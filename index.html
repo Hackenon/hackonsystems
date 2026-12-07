@@ -3,43 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HackOn Photo & Video DeDupe</title>
-<meta name="description" content="HackOn Photo &amp; Video DeDupe — a retro desktop app that finds duplicate photos and videos and cleans up extra movie/TV copies, safely and locally.">
+<title>HackOn Systems</title>
+<meta name="description" content="HackOn Systems: HackOn Photo &amp; Video DeDupe, a free desktop app, and BuzzyBox, a new modular project taking shape.">
 <link rel="icon" href="assets/icon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HackOn Systems">
+<meta property="og:title" content="HackOn Systems">
+<meta property="og:description" content="Photo &amp; Video DeDupe and BuzzyBox, projects from HackOn Systems.">
+<meta property="og:image" content="https://hackonsystems.com/assets/logo-hackon-systems.svg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html"><img class="brandlogo" src="assets/logo-hackon-systems.svg" alt="HackOn Systems"></a>
-  <nav><a href='index.html' style='text-shadow:var(--glow)'>HOME</a><a href='install.html'>INSTALL</a><a href='help.html'>HELP</a><a href='about.html'>ABOUT</a><a href='https://github.com/Hackenon/hackon-dedupe' target='_blank' rel='noopener'>GITHUB</a></nav>
+  <nav aria-label="Site"><a href="index.html" aria-current="page">HOME</a><a href="dedupe.html">PHOTO &amp; VIDEO DEDUPE</a><a href="buzzybox.html">BUZZYBOX</a><a href="about.html">ABOUT</a></nav>
 </div></header>
 
 <section class="hero">
-  <img class="logo" src="assets/logo-hackon.svg" alt="HackOn Photo & Video DeDupe">
-  <div class="tag">// ADVANCED MEDIA RECOVERY &mdash; COMING SOON</div>
-  <p class="pitch">A retro, terminal-styled desktop app that hunts down duplicate and near-duplicate
-  photos and videos &mdash; and cleans up the extra movie and TV copies hiding in your Radarr, Sonarr,
-  Plex and Jellyfin libraries. Safely: nothing is deleted, everything can be undone.</p>
-  <div class="btns">
-    <a class="btn primary" href="https://github.com/Hackenon/hackon-dedupe/releases">&#9654; DOWNLOAD</a>
-    <a class="btn" href="install.html">INSTALL GUIDE</a>
-    <a class="btn" href="https://github.com/Hackenon/hackon-dedupe" target="_blank" rel="noopener">VIEW ON GITHUB</a>
-  </div>
+  <h1>Hack<span class="amber">On</span> Systems<span class="cursor" aria-hidden="true"></span></h1>
+  <div class="tag">// OUR PROJECTS</div>
+  <p class="pitch">Software and hardware projects, built hands-on. Pick one to see more.</p>
 </section>
 <section><div class="wrap">
-  <h2><span class='prompt'>C:\&gt;</span> WHAT IT DOES</h2>
-  <div class="features"><div class='card'><h3>PHOTO DUPLICATES</h3><p>Exact copies and look-alikes &mdash; resized, re-saved, or back-to-back burst shots &mdash; found with perceptual fingerprints. Empty folders are listed for cleanup too.</p></div><div class='card'><h3>MOVIES &amp; TV</h3><p>Finds extra copies, stray folders and empty folders in your Radarr and Sonarr libraries. Move extras to a default or a browsed location; the file the manager tracks is always kept.</p></div><div class='card'><h3>WORKS WITH PLEX &amp; JELLYFIN</h3><p>Hides the review folder from your media server (Plex or Jellyfin) and asks it to rescan after any change, so your library stays in sync.</p></div><div class='card'><h3>SAFE BY DESIGN</h3><p>Nothing is ever deleted. Extras move to a <code>_review</code> folder with full undo, and a group is skipped unless something is kept.</p></div><div class='card'><h3>LOCAL &amp; PRIVATE</h3><p>Runs on your own PC at <code>127.0.0.1</code>. Your files, API keys and server tokens never leave your machine.</p></div><div class='card'><h3>FREE &amp; OPEN SOURCE</h3><p>On GitHub for anyone to read, run and improve. No account, no cloud, no tracking.</p></div></div>
-</div></section>
-<section><div class="wrap">
-  <h2><span class='prompt'>C:\&gt;</span> GET STARTED</h2>
-  <p>Read the <a href="install.html">install guide</a> to set it up on Windows or Mac, then the
-  <a href="help.html">help guide</a> for a walkthrough of every page and scan. When you're ready,
-  grab the latest build from the <a href="https://github.com/Hackenon/hackon-dedupe/releases">releases page</a>.</p>
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> PROJECTS</h2>
+  <div class="features products">
+    <a class="card prodcard" href="dedupe.html">
+      <span class="status">FREE &amp; OPEN SOURCE</span>
+      <h3>PHOTO &amp; VIDEO DEDUPE</h3>
+      <p>A retro, terminal-styled desktop app that finds duplicate photos and videos and cleans up extra movie and TV copies in Radarr, Sonarr, Plex and Jellyfin. Nothing is deleted; everything can be undone.</p>
+      <span class="go">VIEW PRODUCT &rarr;</span>
+    </a>
+    <a class="card prodcard" href="buzzybox.html">
+      <span class="status amber">COMING SOON</span>
+      <h3>BUZZYBOX</h3>
+      <p>A modular system that starts small and grows with you. Mobile app, firmware, wireless, security and a beekeeper's eye, all in one project.</p>
+      <span class="go">VIEW PROJECT &rarr;</span>
+    </a>
+  </div>
 </div></section>
 
 <footer class="site"><div class="wrap">
-  <div>&copy; 2026 HackOn Systems &middot; AGPLv3 &middot; <a href="https://github.com/Hackenon/hackon-dedupe" target="_blank" rel="noopener">Source on GitHub</a></div>
-  <div class="fine">Not affiliated with Plex, Jellyfin, Radarr or Sonarr. Works alongside them.</div>
+  <div>&copy; <span id="yr">2026</span> HackOn Systems</div>
 </div></footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
 </body>
 </html>
