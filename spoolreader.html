@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HackOn Spool Reader</title>
+<meta name="description" content="HackOn Spool Reader: a free Android app that reads the RFID tag on Bambu Lab filament spools with your phone's NFC, shows the filament type and color, and keeps an inventory of your spools.">
+<link rel="icon" href="assets/icon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HackOn Systems">
+<meta property="og:title" content="HackOn Spool Reader">
+<meta property="og:description" content="A free Android app that reads Bambu Lab filament spool RFID tags and keeps an inventory of your spools.">
+<meta property="og:image" content="https://hackonsystems.com/assets/logo-hackon.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><img class="brandlogo" src="assets/logo-hackon-systems.svg" alt="HackOn Systems"></a>
+  <nav aria-label="Site"><a href="index.html">HOME</a><a href="dedupe.html">PHOTO &amp; VIDEO DEDUPE</a><a href="spoolreader.html" aria-current="page">SPOOL READER</a><a href="buzzybox.html">BUZZYBOX</a><a href="about.html">ABOUT</a></nav>
+</div></header>
+<nav class="sub" aria-label="Spool Reader"><a href="spoolreader.html" aria-current="page">OVERVIEW</a><a href="#phones">WILL MY PHONE WORK?</a><a href="#install">INSTALL</a><a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">GITHUB</a></nav>
+
+<section class="hero">
+  <div class="badge">ANDROID</div>
+  <h1>Spool<span class="amber">Reader</span><span class="cursor" aria-hidden="true"></span></h1>
+  <div class="tag">// FREE &amp; OPEN SOURCE &mdash; NO ACCOUNT, NO CLOUD</div>
+  <p class="pitch">Tap your phone on a Bambu Lab filament spool and see what's on it: filament type,
+  color, temperatures, weight and length, read straight from the spool's RFID tag. Then keep track of
+  every spool on your shelf, full or half used.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/Hackenon/hackon-spool-reader/releases">&#9654; DOWNLOAD</a>
+    <a class="btn" href="#install">INSTALL GUIDE</a>
+    <a class="btn" href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">VIEW ON GITHUB</a>
+  </div>
+</section>
+
+<section><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WHAT IT DOES</h2>
+  <div class="features">
+    <div class="card"><h3>READ ANY BAMBU SPOOL</h3><p>Hold the phone to the side of the spool hub. The app unlocks the tag and shows the filament type, color swatch, nozzle and bed temperatures, diameter, weight and length.</p></div>
+    <div class="card"><h3>SPOOL INVENTORY</h3><p>Add each spool you scan as a new full spool or a partial one with the % left. See your whole shelf in one list, with an estimate of how much filament you have in total.</p></div>
+    <div class="card"><h3>EDIT &amp; ADD BY HAND</h3><p>Update the % left as you print, delete empty spools, and add spools without a tag by hand. Scan a spool twice and it knows it's already in your inventory.</p></div>
+    <div class="card"><h3>TELLS YOU WHAT'S WRONG</h3><p>If a tag won't read, the app says why: your phone's NFC chip can't read MIFARE Classic, or the tag isn't a Bambu Lab tag.</p></div>
+    <div class="card"><h3>LOCAL &amp; PRIVATE</h3><p>Everything happens on your phone. No account, no cloud, no tracking. Your inventory is stored only on the phone.</p></div>
+    <div class="card"><h3>FREE &amp; OPEN SOURCE</h3><p>On GitHub under AGPL-3.0 for anyone to read, build and improve. No ads, no in-app purchases.</p></div>
+  </div>
+</div></section>
+
+<section id="phones"><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WILL MY PHONE WORK?</h2>
+  <p>Bambu Lab spools use <strong>MIFARE Classic 1K</strong> RFID tags. Only phones with an <strong>NXP</strong>
+  NFC chip can read them. Many phones, including a lot of Samsung Galaxy and Google Pixel models, have a
+  different NFC chip: they see that a tag is there, but can't unlock or read it.</p>
+  <ul class="list">
+    <li>Android 8.0 or newer, with NFC turned on</li>
+    <li>An NXP NFC chip that supports MIFARE Classic (confirmed working on a Pixel 4a 5G)</li>
+    <li>The app warns you at startup if your phone doesn't report MIFARE Classic support</li>
+  </ul>
+  <p class="muted">Not sure? Install it and try a spool. If your phone can't read the tag, the app will tell you so.</p>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> INSTALL</h2>
+  <ol>
+    <li>Download the latest APK from the <a href="https://github.com/Hackenon/hackon-spool-reader/releases">releases page</a> on your phone.</li>
+    <li>Open it and allow your browser or file manager to install apps when Android asks.</li>
+    <li>Turn on NFC, open <strong>HackOn Spool Reader</strong> and tap <strong>Scan spools</strong>.</li>
+    <li>Hold the back of the phone flat against the side of the spool hub, where the tag is, and keep it still for a second.</li>
+  </ol>
+  <p>Prefer to build it yourself? Open the project in Android Studio and press Run. The
+  <a href="https://github.com/Hackenon/hackon-spool-reader#readme">README</a> has the details.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> CREDITS</h2>
+  <p>The tag format and key derivation are documented by the
+  <a href="https://github.com/Bambu-Research-Group/RFID-Tag-Guide" target="_blank" rel="noopener">Bambu Research Group RFID-Tag-Guide</a>.
+  HackOn Spool Reader is an independent reimplementation in Kotlin based on that work.</p>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div>&copy; 2026 HackOn Systems &middot; AGPLv3 &middot; <a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">Source on GitHub</a></div>
+  <div class="fine">Not affiliated with, endorsed by, or supported by Bambu Lab. "Bambu Lab" is a trademark of its owner.</div>
+</div></footer>
+</body>
+</html>
