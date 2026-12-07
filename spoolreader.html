@@ -19,30 +19,31 @@
   <a class="brand" href="index.html"><img class="brandlogo" src="assets/logo-hackon-systems.svg" alt="HackOn Systems"></a>
   <nav aria-label="Site"><a href="index.html">HOME</a><a href="dedupe.html">PHOTO &amp; VIDEO DEDUPE</a><a href="spoolreader.html" aria-current="page">SPOOL READER</a><a href="buzzybox.html">BUZZYBOX</a><a href="about.html">ABOUT</a></nav>
 </div></header>
-<nav class="sub" aria-label="Spool Reader"><a href="spoolreader.html" aria-current="page">OVERVIEW</a><a href="#phones">WILL MY PHONE WORK?</a><a href="#install">INSTALL</a></nav>
+<nav class="sub" aria-label="Spool Reader"><a href="spoolreader.html" aria-current="page">OVERVIEW</a><a href="#phones">WILL MY PHONE WORK?</a><a href="#install">INSTALL</a><a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">GITHUB</a></nav>
 
 <section class="hero">
-  <div class="badge">ANDROID &middot; BETA TESTING NOW</div>
+  <div class="badge">ANDROID &middot; PUBLIC BETA</div>
   <h1>Spool<span class="amber">Reader</span><span class="cursor" aria-hidden="true"></span></h1>
   <div class="tag">// FREE &amp; OPEN SOURCE &mdash; NO ACCOUNT, NO CLOUD</div>
   <p class="pitch">Tap your phone on a Bambu Lab filament spool and see what's on it: filament type,
   color, temperatures, weight and length, read straight from the spool's RFID tag. Then keep track of
   every spool on your shelf, full or half used.</p>
   <div class="btns">
-    <span class="btn primary" aria-disabled="true">BETA TESTING NOW</span>
+    <a class="btn primary" href="https://github.com/Hackenon/hackon-spool-reader/releases">&#9654; DOWNLOAD BETA</a>
     <a class="btn" href="#install">INSTALL GUIDE</a>
+    <a class="btn" href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">VIEW ON GITHUB</a>
   </div>
 </section>
 
 <section><div class="wrap">
   <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WHAT IT DOES</h2>
   <div class="features">
-    <div class="card"><h3>READ ANY BAMBU SPOOL</h3><p>Hold the phone to the side of the spool hub. The app unlocks the tag and shows the filament type, color swatch, nozzle and bed temperatures, diameter, weight and length.</p></div>
+    <div class="card"><h3>READ ANY BAMBU SPOOL</h3><p>Hold the phone to the side of the spool hub. The app unlocks the tag and shows the filament type, official Bambu color name and swatch, nozzle and bed temperatures, diameter, weight and length.</p></div>
     <div class="card"><h3>SPOOL INVENTORY</h3><p>Add each spool you scan as a new full spool or a partial one with the % left. See your whole shelf in one list, with an estimate of how much filament you have in total.</p></div>
     <div class="card"><h3>EDIT &amp; ADD BY HAND</h3><p>Update the % left as you print, delete empty spools, and add spools without a tag by hand. Scan a spool twice and it knows it's already in your inventory.</p></div>
     <div class="card"><h3>TELLS YOU WHAT'S WRONG</h3><p>If a tag won't read, the app says why: your phone's NFC chip can't read MIFARE Classic, or the tag isn't a Bambu Lab tag.</p></div>
     <div class="card"><h3>LOCAL &amp; PRIVATE</h3><p>Everything happens on your phone. No account, no cloud, no tracking. Your inventory is stored only on the phone.</p></div>
-    <div class="card"><h3>FREE &amp; OPEN SOURCE</h3><p>Coming to GitHub under AGPL-3.0 for anyone to read, build and improve. No ads, no in-app purchases.</p></div>
+    <div class="card"><h3>FREE &amp; OPEN SOURCE</h3><p>On GitHub under AGPL-3.0 for anyone to read, build and improve. No ads, no in-app purchases.</p></div>
   </div>
 </div></section>
 
@@ -62,13 +63,13 @@
 <section id="install"><div class="wrap">
   <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> INSTALL</h2>
   <ol>
-    <li>Download the APK on your phone. The app is in beta testing now; the public download will be linked here when it's ready.</li>
+    <li>On your phone, open the <a href="https://github.com/Hackenon/hackon-spool-reader/releases">releases page</a> and download the latest <code>hackon-spool-reader-x.y.z.apk</code>. The app is in public beta.</li>
     <li>Open it and allow your browser or file manager to install apps when Android asks.</li>
     <li>Turn on NFC, open <strong>HackOn Spool Reader</strong> and tap <strong>Scan spools</strong>.</li>
     <li>Hold the back of the phone flat against the side of the spool hub, where the tag is, and keep it still for a second.</li>
   </ol>
-  <p class="muted">Prefer to build it yourself? The source code goes up on GitHub at launch, with
-  instructions for building it in Android Studio.</p>
+  <p>Prefer to build it yourself? Open the project in Android Studio and press Run. The
+  <a href="https://github.com/Hackenon/hackon-spool-reader#readme">README</a> has the details.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -79,7 +80,7 @@
 </div></section>
 
 <footer class="site"><div class="wrap">
-  <div>&copy; 2026 HackOn Systems &middot; AGPLv3 &middot; Source on GitHub after beta</div>
+  <div>&copy; 2026 HackOn Systems &middot; AGPLv3 &middot; <a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">Source on GitHub</a></div>
   <div class="fine">Not affiliated with, endorsed by, or supported by Bambu Lab. "Bambu Lab" is a trademark of its owner.</div>
 </div></footer>
 </body>
