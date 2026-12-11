@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HackOn Spool Reader</title>
-<meta name="description" content="HackOn Spool Reader: a free Android app that reads the RFID tag on Bambu Lab filament spools with your phone's NFC, shows the filament type and color, and keeps an inventory of your spools.">
+<meta name="description" content="HackOn Spool Reader: a free Android app that reads the RFID tag on Bambu Lab, QIDI Box, OpenSpool, OpenTag3D and Anycubic filament spools with your phone's NFC, shows the filament type and color, keeps one inventory of all your spools and exports it to a spreadsheet.">
 <link rel="icon" href="assets/icon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HackOn Systems">
 <meta property="og:title" content="HackOn Spool Reader">
-<meta property="og:description" content="A free Android app that reads Bambu Lab filament spool RFID tags and keeps an inventory of your spools.">
+<meta property="og:description" content="A free Android app that reads Bambu Lab, QIDI Box, OpenSpool, OpenTag3D and Anycubic filament spool tags and keeps one inventory of your spools.">
 <meta property="og:image" content="https://hackonsystems.com/assets/logo-hackon.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
@@ -19,15 +19,15 @@
   <a class="brand" href="index.html"><img class="brandlogo" src="assets/logo-hackon-systems-static.svg" alt="HackOn Systems"></a>
   <nav aria-label="Site"><a href="index.html">HOME</a><a href="dedupe.html">PHOTO &amp; VIDEO DEDUPE</a><a href="spoolreader.html" aria-current="page">SPOOL READER</a><a href="buzzybox.html">BUZZYBOX</a><a href="about.html">ABOUT</a></nav>
 </div></header>
-<nav class="sub" aria-label="Spool Reader"><a href="spoolreader.html" aria-current="page">OVERVIEW</a><a href="#phones">WILL MY PHONE WORK?</a><a href="#install">INSTALL</a><a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">GITHUB</a></nav>
+<nav class="sub" aria-label="Spool Reader"><a href="spoolreader.html" aria-current="page">OVERVIEW</a><a href="#supported">SUPPORTED SPOOLS</a><a href="#whatsnew">WHAT'S NEW</a><a href="#phones">WILL MY PHONE WORK?</a><a href="#install">INSTALL</a><a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">GITHUB</a></nav>
 
 <section class="hero">
-  <div class="badge">ANDROID &middot; PUBLIC BETA</div>
+  <div class="badge">ANDROID &middot; PUBLIC BETA &middot; VERSION 0.4.0</div>
   <h1>Spool<span class="amber">Reader</span><span class="cursor" aria-hidden="true"></span></h1>
   <div class="tag">// FREE &amp; OPEN SOURCE &mdash; NO ACCOUNT, NO CLOUD</div>
-  <p class="pitch">Tap your phone on a Bambu Lab filament spool and see what's on it: filament type,
-  color, temperatures, weight and length, read straight from the spool's RFID tag. Then keep track of
-  every spool on your shelf, full or half used.</p>
+  <p class="pitch">Tap your phone on a Bambu Lab, QIDI Box, OpenSpool, OpenTag3D or Anycubic filament spool and see what's on it: filament type,
+  color and more, read straight from the spool's RFID tag. Then keep track of
+  every spool on your shelf, full or half used, in one list that shows which system each one belongs to, and take it to a spreadsheet on your PC.</p>
   <div class="btns">
     <a class="btn primary" href="https://github.com/Hackenon/hackon-spool-reader/releases">&#9654; DOWNLOAD BETA</a>
     <a class="btn" href="#install">INSTALL GUIDE</a>
@@ -38,19 +38,57 @@
 <section><div class="wrap">
   <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WHAT IT DOES</h2>
   <div class="features">
-    <div class="card"><h3>READ ANY BAMBU SPOOL</h3><p>Hold the phone to the side of the spool hub. The app unlocks the tag and shows the filament type, official Bambu color name and swatch, nozzle and bed temperatures, diameter, weight and length.</p></div>
-    <div class="card"><h3>SPOOL INVENTORY</h3><p>Add each spool you scan as a new full spool or a partial one with the % left. See your whole shelf in one list, with an estimate of how much filament you have in total.</p></div>
+    <div class="card"><h3>READ SPOOL TAGS</h3><p>Hold the phone to the side of the spool hub. The app reads the tag and shows the filament type and a color swatch. Bambu Lab spools also show the official color name, temperatures, diameter, weight and length; other systems show what their tags store.</p></div>
+    <div class="card"><h3>SPOOL INVENTORY</h3><p>Add each spool you scan as a new full spool or a partial one with the % left. See your whole shelf in one list, each spool labelled with its system (and brand, when the tag says), with an estimate of how much filament you have in total.</p></div>
     <div class="card"><h3>EDIT &amp; ADD BY HAND</h3><p>Update the % left as you print, delete empty spools, and add spools without a tag by hand. Scan a spool twice and it knows it's already in your inventory.</p></div>
-    <div class="card"><h3>TELLS YOU WHAT'S WRONG</h3><p>If a tag won't read, the app says why: your phone's NFC chip can't read MIFARE Classic, or the tag isn't a Bambu Lab tag.</p></div>
+    <div class="card"><h3>TELLS YOU WHAT'S WRONG</h3><p>If a tag won't read, the app says why: your phone's NFC chip can't read MIFARE Classic, or the tag isn't one of the supported spool tags.</p></div>
+    <div class="card"><h3>SPREADSHEET EXPORT &amp; IMPORT</h3><p>Tap Spreadsheet on the inventory screen to share or save your inventory as a CSV file that opens in Excel, Google Sheets or LibreOffice. Edit it on your PC and import it back: changed rows update, new rows are added, and nothing is ever deleted.</p></div>
     <div class="card"><h3>LOCAL &amp; PRIVATE</h3><p>Everything happens on your phone. No account, no cloud, no tracking. Your inventory is stored only on the phone.</p></div>
     <div class="card"><h3>FREE &amp; OPEN SOURCE</h3><p>On GitHub under AGPL-3.0 for anyone to read, build and improve. No ads, no in-app purchases.</p></div>
   </div>
 </div></section>
 
+<section id="supported"><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> SUPPORTED SPOOLS</h2>
+  <div class="features">
+    <div class="card"><h3>BAMBU LAB &mdash; YES</h3><p>Full tag contents: type, color, temperatures, weight, length and dates. Tested on real spools.</p></div>
+    <div class="card"><h3>QIDI BOX &mdash; YES (NEW)</h3><p>Material, color and manufacturer, from QIDI's published tag guide. New in this version and not yet tested on a real QIDI spool.</p></div>
+    <div class="card"><h3>OPENSPOOL &mdash; YES (NEW)</h3><p>Open NFC tags with plain JSON: type, color, brand and temperatures. New in this version and not yet tested on a real tag.</p></div>
+    <div class="card"><h3>OPENTAG3D &mdash; YES (NEW)</h3><p>Open tag standard, version 2.x: material, brand, colors, diameter, temperatures, weight and dates. New in this version and not yet tested on a real tag.</p></div>
+    <div class="card"><h3>ANYCUBIC ACE &mdash; YES (NEW, LESS CERTAIN)</h3><p>Material, color, temperatures, diameter and length. Anycubic has no public tag specification, so this follows a community-documented layout and a value may be wrong. Not yet tested on a real tag.</p></div>
+    <div class="card"><h3>ELEGOO CANVAS &mdash; NO</h3><p>Elegoo's published tag guide contradicts itself on the byte layout, so the tags can't be read reliably yet.</p></div>
+    <div class="card"><h3>CREALITY CFS &mdash; NO</h3><p>Creality encrypts its tags and has not published how, so the app can't read them.</p></div>
+    <div class="card"><h3>SNAPMAKER U1 &mdash; NO</h3><p>Snapmaker's own tags are proprietary and signed, with no public format.</p></div>
+  </div>
+  <p class="muted">Spools you add by hand, from any brand, go into the same inventory.</p>
+</div></section>
+
+<section id="whatsnew"><div class="wrap">
+  <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WHAT'S NEW</h2>
+  <h3>0.4.0 &mdash; 11 December 2026 (current release)</h3>
+  <ul class="list">
+    <li>Reads QIDI Box, OpenSpool, OpenTag3D 2.x and Anycubic ACE tags, as well as Bambu Lab. Not yet tested on real tags of those four.</li>
+    <li>One inventory for every system, with a system and brand label on each spool</li>
+    <li>Spreadsheet export and import (CSV) from the inventory screen</li>
+    <li>Older inventories load unchanged</li>
+    <li>Not supported: Elegoo CANVAS, Creality CFS and stock Snapmaker U1 tags (see above for why)</li>
+  </ul>
+  <h3>0.3.0 &mdash; 7 December 2026 (previous release)</h3>
+  <ul class="list">
+    <li>Bambu official color names, in your phone's language when Bambu has a translation</li>
+    <li>HackOn Systems look, inventory sorting by type, color or % used, and signed releases</li>
+  </ul>
+  <h3>0.2.0 &mdash; 7 December 2026</h3>
+  <ul class="list">
+    <li>First release: reads Bambu Lab spool tags and keeps a spool inventory on the phone</li>
+  </ul>
+  <p class="muted">The full list is in the <a href="https://github.com/Hackenon/hackon-spool-reader/blob/main/CHANGELOG.md" target="_blank" rel="noopener">changelog on GitHub</a>.</p>
+</div></section>
+
 <section id="phones"><div class="wrap">
   <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> WILL MY PHONE WORK?</h2>
-  <p>Bambu Lab spools use <strong>MIFARE Classic 1K</strong> RFID tags. Only phones with an <strong>NXP</strong>
-  NFC chip can read them. Many phones, including a lot of Samsung Galaxy and Google Pixel models, have a
+  <p>Bambu Lab and QIDI Box spools use <strong>MIFARE Classic 1K</strong> RFID tags. Only phones with an <strong>NXP</strong>
+  NFC chip can read them. OpenSpool, OpenTag3D and Anycubic spools use ordinary NTAG tags, which any NFC phone can read. Many phones, including a lot of Samsung Galaxy and Google Pixel models, have a
   different NFC chip: they see that a tag is there, but can't unlock or read it.</p>
   <ul class="list">
     <li>Android 8.0 or newer, with NFC turned on</li>
@@ -76,13 +114,17 @@
   <h2><span class="prompt" aria-hidden="true">C:\&gt;</span> CREDITS</h2>
   <p>The tag format and key derivation are documented by the
   <a href="https://github.com/Bambu-Research-Group/RFID-Tag-Guide" target="_blank" rel="noopener">Bambu Research Group RFID-Tag-Guide</a>.
-  HackOn Spool Reader is an independent reimplementation in Kotlin based on that work.</p>
+  HackOn Spool Reader is an independent reimplementation in Kotlin based on that work.
+  QIDI Box support is written from QIDI's published
+  <a href="https://wiki.qidi3d.com/en/QIDIBOX/RFID" target="_blank" rel="noopener">QIDI BOX RFID-Tag-Guide</a>.
+  OpenSpool and OpenTag3D support follows their published specifications (<a href="https://github.com/RobThree/OpenSpool" target="_blank" rel="noopener">OpenSpool</a>,
+  <a href="https://opentag3d.info/spec" target="_blank" rel="noopener">OpenTag3D</a>), and Anycubic support follows the layout documented by
+  <a href="https://github.com/DnG-Crafts/ACE-RFID" target="_blank" rel="noopener">DnG-Crafts</a>.</p>
 </div></section>
-
 
 <footer class="site"><div class="wrap">
   <div>&copy; 2026 HackOn Systems &middot; AGPLv3 &middot; <a href="https://github.com/Hackenon/hackon-spool-reader" target="_blank" rel="noopener">Source on GitHub</a></div>
-  <div class="fine">Not affiliated with, endorsed by, or supported by Bambu Lab. "Bambu Lab" is a trademark of its owner.</div>
+  <div class="fine">Not affiliated with, endorsed by, or supported by Bambu Lab, QIDI, Anycubic, Elegoo, OpenSpool or OpenTag3D. All product and brand names are trademarks of their owners.</div>
 </div></footer>
 </body>
 </html>
