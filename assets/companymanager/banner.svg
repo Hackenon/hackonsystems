@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Terminal-style card: HackOn Systems Company Manager, an AI assistant in beta">
+<defs><filter id="g" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#ffb000"/></marker></defs>
+<rect width="1200" height="420" fill="#000"/>
+<rect x="14" y="14" width="1172" height="392" fill="none" stroke="#17632b" stroke-width="2"/>
+<line x1="14" y1="62" x2="1186" y2="62" stroke="#17632b" stroke-width="2"/>
+<circle cx="44" cy="38" r="7" fill="#17632b"/><circle cx="68" cy="38" r="7" fill="#17632b"/><circle cx="92" cy="38" r="7" fill="#17632b"/>
+<text x="600" y="45" text-anchor="middle" font-family="'Courier New','DejaVu Sans Mono',monospace" font-size="18" fill="#5c8f6c">company_manager</text>
+<g font-family="'Courier New','DejaVu Sans Mono',monospace" font-size="30" filter="url(#g)">
+<text x="60" y="130" fill="#33ff66" font-weight="bold">&gt; company_manager --status</text>
+<text x="60" y="190" fill="#bdeccb">role ........... <tspan fill="#ffb000">AI assistant (beta)</tspan></text>
+<text x="60" y="240" fill="#bdeccb">rules .......... shared, checked daily</text>
+<text x="60" y="290" fill="#bdeccb">approvals ...... a person says yes</text>
+<text x="60" y="340" fill="#bdeccb">status ......... learning the job</text>
+<text x="60" y="388" fill="#33ff66" font-weight="bold">&gt;</text>
+</g>
+<rect x="92" y="364" width="18" height="30" fill="#33ff66" filter="url(#g)"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</svg>
